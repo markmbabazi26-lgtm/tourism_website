@@ -154,6 +154,9 @@
         .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 20px; font-size: 12px; font-weight: 500; }
         .footer .brand-logo { width: 205px; filter: drop-shadow(0 1px 2px rgba(0,0,0,.15)); }
         .footer-note { max-width: 330px; text-align: right; line-height: 1.6; }
+        .footer-links { display: flex; flex-wrap: wrap; gap: 12px 18px; }
+        .footer-links a { color: rgba(255,255,255,.9); text-decoration: underline; text-underline-offset: 3px; }
+        .footer-links a:hover { color: var(--lime); }
 
         :focus-visible { outline: 3px solid #a8c345; outline-offset: 3px; }
         @media (max-width: 900px) {
@@ -518,6 +521,11 @@
                 <img class="brand-logo" src="photos/crest-tours-logo.svg" alt="Crest Tours and Safaris">
             </a>
             <span>Made for the moments that take your breath away.</span>
+            <div class="footer-links" aria-label="Contact links">
+                <a href="https://wa.me/256700900395" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                <a href="mailto:markmbabazi26@gmail.com">Email us</a>
+                <a href="#plan">Plan your trip</a>
+            </div>
             <span class="footer-note">Trip estimates are indicative. Confirm current park fees and permit availability before booking.</span>
         </div>
     </footer>
