@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://markmbabazi26-lgtm.github.io/tourism_website/sitemap.xml
+Sitemap: https://cresttoursandsafaris.runs-at.dev/sitemap.xml
